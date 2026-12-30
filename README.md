@@ -103,6 +103,12 @@ procedures: environment setup (`.env`, OPAQUE server secrets),
 exercising the live API with real OPAQUE cryptography, and the
 numbered Bruno collection (`apps/api/bruno/`).
 
+## Security
+
+To report a vulnerability, do not open a public issue. See
+[`SECURITY.md`](SECURITY.md) for the private reporting channels, the
+scope, and the known limits of the current design.
+
 ## License
 
 MIT -- see [`LICENSE`](LICENSE).
