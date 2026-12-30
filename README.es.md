@@ -102,6 +102,12 @@ completo de verificación: setup de entorno (`.env`, secretos del
 servidor OPAQUE), cómo ejercitar la API en vivo con criptografía OPAQUE
 real, y la colección numerada de Bruno (`apps/api/bruno/`).
 
+## Seguridad
+
+Para reportar una vulnerabilidad, no abras un issue público. Ver
+[`SECURITY.es.md`](SECURITY.es.md) para los canales de reporte privado,
+el alcance y los límites conocidos del diseño actual.
+
 ## Licencia
 
 MIT — ver [`LICENSE`](LICENSE).
